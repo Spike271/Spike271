@@ -16,7 +16,7 @@
 ![Firebase](https://img.shields.io/badge/Firestore-FFCA28?logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-Also: Paging 3, KSP, Coroutines/Flow, MVI, Java, C++ (raylib), Python
+Also: Paging 3, KSP, Coroutines/Flow, MVVM, Java
 
 #
 
